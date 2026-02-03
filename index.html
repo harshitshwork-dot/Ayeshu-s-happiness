@@ -17,17 +17,25 @@
 
     .card {
       background: #ffffff;
-      padding: 40px;
+      padding: 40px 30px;
       border-radius: 18px;
       text-align: center;
       box-shadow: 0 10px 25px rgba(0,0,0,0.15);
       width: 90%;
-      max-width: 420px;
+      max-width: 440px;
+    }
+
+    .cat {
+      width: 160px;
+      margin-bottom: 20px;
+      border-radius: 12px;
     }
 
     h1 {
       color: #d6336c;
       margin-bottom: 30px;
+      font-size: 18px;
+      line-height: 1.4;
       transition: all 0.3s ease;
     }
 
@@ -63,8 +71,20 @@
 <body>
 
   <div class="card">
+
+    <!-- Cute Cat GIF -->
+    <img 
+      src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" 
+      alt="Cute Cat"
+      class="cat"
+    />
+
     <h1 id="question">
-      Hey Ayeshu, when can we meet in this month of love? 💕
+      Hey Ayeshuu, you know you are the best, smartest, and the hottest person I know.  
+      As Feb is the month of Love and I see my lady is feeling low,  
+      I would like to throw a question to you:  
+      <br><br>
+      <strong>Can we meet in this month of love as many times as we can? 💕</strong>
     </h1>
 
     <div class="buttons" id="buttons">
@@ -108,8 +128,12 @@
 
     function yesClicked() {
       document.querySelector(".card").innerHTML = `
+        <img 
+          src="https://media.giphy.com/media/MDJ9IbxxvDUQM/giphy.gif" 
+          style="width:180px; border-radius:12px; margin-bottom:20px;"
+        />
         <h1>It’s a YES 💖</h1>
-        <p>Now tell me the date 😏✨</p>
+        <p>Now tell me the dates already 😏✨</p>
       `;
     }
   </script>
